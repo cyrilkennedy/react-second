@@ -1,0 +1,38 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #333;
+    flex-direction: row;
+    border-radius: 30px;
+}
+.navlist{
+    display: flex;
+    list-style: none;
+    margin-top: 0px;
+    padding: 0px;
+}
+.navitem {
+    list-style: none;
+    color: white;
+    text-decoration: none;
+    margin-top: 28px;
+    margin-left: 220px;
+    font-size: 18px;
+}
+.navitem a {
+    
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+.navitem a:hover {
+    background-color: #555;
+    border-radius: 5px;
+}
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}

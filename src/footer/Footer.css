@@ -1,0 +1,17 @@
+.footer {
+  text-align: center;
+  padding: 15px 0;
+  background: #1e1e1e;
+  color: #ccc;
+  font-size: 14px;
+  margin-top: 20px;
+  border-radius: 20px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer p:hover {
+  color: #fff;
+}

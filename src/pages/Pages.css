@@ -1,0 +1,51 @@
+.pages-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+.pages-page h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 28px;
+  color: #222;
+}
+
+.pages-description {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.pages-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.pages-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+.pages-card:hover {
+  transform: translateY(-5px);
+}
+
+.pages-card h3 {
+  margin-bottom: 10px;
+  color: #0066ff;
+}
+
+.pages-card p {
+  color: #444;
+  font-size: 14px;
+  line-height: 1.5;
+}

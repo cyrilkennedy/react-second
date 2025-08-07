@@ -1,0 +1,115 @@
+.contact-page {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-page h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  /* margin-top: 30px; */
+}
+
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #444;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.submit-button {
+  padding: 12px;
+  font-size: 16px;
+  background-color: #0066ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 30px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.submit-button:hover {
+  background-color: #004ccc;
+}
+
+.error {
+  color: red;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.submitted-data {
+  margin-top: 25px;
+  background-color: #eaf5ea;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #c6e6c5;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.submitted-data h3 {
+  margin-top: 0;
+  color: #2e7d32;
+}
+.submitted-data p {
+    margin-top: 30px 0;
+    color: #555;
+}
+.forminput{
+    margin: 10px;
+    padding: 20px;
+}
+.forminput input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+.forminput textarea {
+    width: 100%;
+    height: 90px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    resize: vertical;
+}
+.contact-description {
+  text-align: center;
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
